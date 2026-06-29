@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/AuthPage",
+    "pages/MainPage",
+    "pages/ProvinceChoice",
+    "pages/AddCity",
+    "pages/ScheduleSettings",
+    "pages/AboutPage"
+  ]
+}

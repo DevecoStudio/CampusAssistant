@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Campus Assistant - All-in-one Campus Tool"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Weather, Schedule, Memo, Timer - Your Campus Companion"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Campus Assistant"
+    }
+  ]
+}

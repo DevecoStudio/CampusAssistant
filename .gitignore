@@ -1,0 +1,28 @@
+# HarmonyOS / DevEco Studio
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# Signing config (contains passwords - DO NOT COMMIT)
+/build-profile.json5
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Server
+/server/node_modules
+/server/.env
+/server/users.db

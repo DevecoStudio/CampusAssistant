@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "校园助手 - 一站式校园工具"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "天气、课表、备忘、计时，陪伴你的校园生活"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "校园助手"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于获取您的位置以提供本地天气信息"
+    }
+  ]
+}
